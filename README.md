@@ -4,22 +4,20 @@
 
 ## Vídeos das Atividades
 
-[![Atividade 1](https://img.youtube.com/vi/Q39INCee11Y/maxresdefault.jpg)](https://youtu.be/Q39INCee11Y)
+[![Atividade 1](https://img.youtube.com/vi/Q39INCee11Y/maxresdefault.jpg)](https://canva.link/rwaxwno1mw529hx)
 
-[![Atividade 2](https://img.youtube.com/vi/DRG8Skk56Jc/maxresdefault.jpg)](https://youtu.be/DRG8Skk56Jc)
+[![Atividade 2](https://img.youtube.com/vi/DRG8Skk56Jc/maxresdefault.jpg)](https://canva.link/ztiqa278qduuf2d)
 
-[![Atividade 3](https://img.youtube.com/vi/qeJTOLXzPTY/maxresdefault.jpg)](https://youtu.be/qeJTOLXzPTY)
+[![Atividade 3](https://img.youtube.com/vi/qeJTOLXzPTY/maxresdefault.jpg)](https://canva.link/934mhpv1m2g96yq)
 
 ---
 
 ## Conceito do Jogo
 
-![Infinity Shadow](Infinity-Shadow.jpg)
+[![Infinity Shadow](Infinity-Shadow.jpg)](https://canva.link/yju0ew0tbm58xjf)
 
 Documento:
 [**Infinity Shadow (História e Conceito)**](Documento.md)
-
-Slides: https://canva.link/yju0ew0tbm58xjf
 
 ### Proposta Simples de Jogo
 * **Nome do jogo:** Infinity Shadow.
