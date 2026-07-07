@@ -2,13 +2,9 @@
 
 <img src="logo_senai.png" alt="Logo SENAI" height="28">
 
-## Vídeos das Atividades
+## Slide das Atividades
 
-[![Atividade 1](https://img.youtube.com/vi/Q39INCee11Y/maxresdefault.jpg)](https://canva.link/rwaxwno1mw529hx)
-
-[![Atividade 2](https://img.youtube.com/vi/DRG8Skk56Jc/maxresdefault.jpg)](https://canva.link/ztiqa278qduuf2d)
-
-[![Atividade 3](https://img.youtube.com/vi/qeJTOLXzPTY/maxresdefault.jpg)](https://canva.link/934mhpv1m2g96yq)
+[![Atividade](https://img.youtube.com/vi/Q39INCee11Y/maxresdefault.jpg)](https://canva.link/rwaxwno1mw529hx)
 
 ---
 
