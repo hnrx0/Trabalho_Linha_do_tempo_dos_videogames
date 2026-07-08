@@ -4,7 +4,7 @@
 
 ## Slide das Atividades
 
-[![Atividade](https://img.youtube.com/vi/Q39INCee11Y/maxresdefault.jpg)](https://canva.link/rwaxwno1mw529hx)
+[![Atividade](Capa.png)](https://canva.link/rwaxwno1mw529hx)
 
 ---
 
