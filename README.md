@@ -10,7 +10,7 @@
 
 ## Conceito do Jogo
 
-[![Infinity Shadow](Infinity-Shadow.jpg)](https://canva.link/yju0ew0tbm58xjf)
+![](Infinity-Shadow.jpg)
 
 Documento:
 [**Infinity Shadow (História e Conceito)**](Documento.md)
